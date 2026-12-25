@@ -1,5 +1,5 @@
 # Track CSV · 田径径赛成绩校验器
-当前版本：MoonBit 核心库与 JavaScript 后端 CLI。本机通过 36 个 MoonBit 测试块（其中 35 个与 CLI 共用同一组输入）和 35 个 CLI 用例。已公开 GitHub；尚未报名、发布到 Mooncakes 或验收。AI 辅助生成，须由使用者审查。
+当前版本：MoonBit 核心库与 JavaScript 后端 CLI。本机通过 36 个 MoonBit 测试块（其中 35 个与 CLI 共用同一组输入）和 35 个 CLI 用例。已公开 GitHub；已发布到 Mooncakes（0.1.0）；尚未确认报名或通过验收。AI 辅助生成，须由使用者审查。
 
 ## 用途
 
@@ -18,7 +18,7 @@ CLI 从标准输入读取 UTF-8；有效时输出 OK 并返回 0，有问题时�
 
 ## 库接口
 
-核心包公开 `validate(csv : String) -> Array[String]`。在消费者的 `moon.pkg` 中导入 `"Sshui-999/trackcsv" @trackcsv`，再调用 `@trackcsv.validate(csv)`；空数组表示没有发现问题。模块名 `Sshui-999/trackcsv` 是拟用模块名，尚未发布到 Mooncakes。
+核心包公开 `validate(csv : String) -> Array[String]`。在消费者的 `moon.pkg` 中导入 `"Sshui-999/trackcsv" @trackcsv`，再调用 `@trackcsv.validate(csv)`；空数组表示没有发现问题。模块名 `Sshui-999/trackcsv` 已发布到 Mooncakes，版本为 0.1.0。
 
 >
 ## 输入约定
