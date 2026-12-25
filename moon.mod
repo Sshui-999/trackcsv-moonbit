@@ -19,7 +19,7 @@ repository = "https://github.com/Sshui-999/trackcsv-moonbit"
 
 license = "Apache-2.0"
 
-keywords = ["csv", "athletics", "validation"]
+keywords = [ "csv", "athletics", "validation" ]
 
 preferred_target = "js"
 
