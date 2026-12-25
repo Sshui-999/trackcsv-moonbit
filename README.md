@@ -1,5 +1,5 @@
 # Track CSV · 田径径赛成绩校验器
-本地草稿：MoonBit 核心库与 JavaScript 后端 CLI。已运行一个 MoonBit 测试块和 35 个 CLI 用例；尚未报名、发布或验收。AI 辅助生成，须由使用者审查。
+当前版本：MoonBit 核心库与 JavaScript 后端 CLI。本机通过 36 个 MoonBit 测试块（其中 35 个与 CLI 共用同一组输入）和 35 个 CLI 用例。已公开 GitHub；尚未报名、发布到 Mooncakes 或验收。AI 辅助生成，须由使用者审查。
 
 ## 用途
 
