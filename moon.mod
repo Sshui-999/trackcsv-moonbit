@@ -15,12 +15,12 @@ version = "0.1.0"
 
 readme = "README.mbt.md"
 
-repository = ""
+repository = "https://github.com/Sshui-999/trackcsv-moonbit"
 
 license = "Apache-2.0"
 
-keywords = [ ]
+keywords = ["csv", "athletics", "validation"]
 
-preferred_target = "wasm"
+preferred_target = "js"
 
-description = ""
+description = "Validate track and field results CSV records"
