@@ -9,7 +9,7 @@
 //   "moonbitlang/x@0.4.6",
 // }
 
-name = "local/trackcsv"
+name = "Sshui-999/trackcsv"
 
 version = "0.1.0"
 

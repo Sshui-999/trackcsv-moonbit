@@ -1,5 +1,5 @@
 import {
-  "local/trackcsv" @lib,
+  "Sshui-999/trackcsv" @lib,
 }
 
 pkgtype(kind: "executable")

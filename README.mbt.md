@@ -18,7 +18,7 @@ CLI 从标准输入读取 UTF-8；有效时输出 OK 并返回 0，有问题时�
 
 ## 库接口
 
-核心包公开 `validate(csv : String) -> Array[String]`。在消费者的 `moon.pkg` 中导入 `"local/trackcsv" @trackcsv`，再调用 `@trackcsv.validate(csv)`；空数组表示没有发现问题。模块名 `local/trackcsv` 是本地占位名，发布前需要调整。
+核心包公开 `validate(csv : String) -> Array[String]`。在消费者的 `moon.pkg` 中导入 `"Sshui-999/trackcsv" @trackcsv`，再调用 `@trackcsv.validate(csv)`；空数组表示没有发现问题。模块名 `Sshui-999/trackcsv` 是拟用模块名，尚未发布到 Mooncakes。
 
 >
 ## 输入约定
